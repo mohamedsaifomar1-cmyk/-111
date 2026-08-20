@@ -1,0 +1,8 @@
+{
+  "name": "Remix EduPlatform - Multi-Tenant LMS",
+  "description": "Production-grade multi-tenant educational SaaS platform with tenant isolation, atomic subscription codes, course management, video streaming, interactive exams with real-time autosave, homework grading, and Super Admin dashboard powered by Eng. Omar Khaled Elnaqiti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "settings": {
+    "superAdminName": "Omar Khaled Elnaqiti",
+    "superAdminTitle": "Eng. Omar Khaled Elnaqiti",
+    "superAdminPhone": "01558521369",
+    "superAdminEmail": "omar@eduplatform.com",
+    "platformName": "EduPlatform",
+    "allowPublicTeacherRegistration": true,
+    "maintenanceMode": false,
+    "lastBackupDate": "2026-08-20T11:54:30.768Z"
+  },
+  "tenants": [
+    {
+      "slug": "test-physics-2026",
+      "name": "أستاذ محمد فيزياء",
+      "teacherName": "محمد أحمد",
+      "teacherEmail": "mohamed.test@physics.com",
+      "teacherPhone": "01012345678",
+      "subject": "الفيزياء",
+      "bio": "منصة الأستاذ محمد أحمد التعليمية لمادة الفيزياء",
+      "themeColor": "#6366f1",
+      "status": "active",
+      "customDomain": "test-physics-2026.eduplatform.com",
+      "logoUrl": "https://api.dicebear.com/7.x/initials/svg?seed=%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D8%AD%D9%85%D8%AF",
+      "bannerUrl": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&auto=format&fit=crop&q=80",
+      "id": "tenant_6fb8fdce-1835-45b4-8a83-270933538c5a",
+      "createdAt": "2026-08-20T12:11:47.026Z",
+      "updatedAt": "2026-08-20T12:11:47.026Z"
+    }
+  ],
+  "users": [
+    {
+      "name": "Omar Khaled Elnaqiti",
+      "email": "omar@eduplatform.com",
+      "phone": "01558521369",
+      "passwordHash": "$2b$10$CPhqsQRUJPVCsF2C0f8kIOqRngZ/pB5BeKuCr7Nln7HVsgYihMHSG",
+      "role": "super_admin",
+      "status": "active",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "id": "usr_2b236671-7bbe-478f-801b-30267629857a",
+      "createdAt": "2026-08-20T11:54:31.151Z",
+      "updatedAt": "2026-08-20T11:54:31.151Z"
+    },
+    {
+      "tenantId": "tenant_6fb8fdce-1835-45b4-8a83-270933538c5a",
+      "name": "محمد أحمد",
+      "email": "mohamed.test@physics.com",
+      "phone": "01012345678",
+      "passwordHash": "$2b$10$G.3tdypHF/RggaMsAuEv1OpXZH74K3/aEj4fOLnO8nkjRCQrACHse",
+      "role": "teacher",
+      "status": "active",
+      "avatarUrl": "https://api.dicebear.com/7.x/initials/svg?seed=%D9%85%D8%AD%D9%85%D8%AF%20%D8%A3%D8%AD%D9%85%D8%AF",
+      "id": "usr_ce8551cc-0aa3-4b5d-a510-c1d2ac0c8695",
+      "createdAt": "2026-08-20T12:11:47.134Z",
+      "updatedAt": "2026-08-20T12:11:47.134Z"
+    }
+  ],
+  "courses": [],
+  "sections": [
+    {
+      "tenantId": "tenant_9372eafe-e2ac-47c0-8ec1-113b0084e2fc",
+      "courseId": "crs_844b22db-6be0-42ff-8bf3-8975b4d08b89",
+      "title": "الوحدة الأولى: التفاضل والتكامل وتطبيقاته الحياتية",
+      "order": 1,
+      "id": "sec_7257d003-4059-415e-b5de-ff7bf98adc92",
+      "createdAt": "2026-08-20T11:54:31.152Z"
+    },
+    {
+      "tenantId": "tenant_9372eafe-e2ac-47c0-8ec1-113b0084e2fc",
+      "courseId": "crs_844b22db-6be0-42ff-8bf3-8975b4d08b89",
+      "title": "الوحدة الثانية: الجبر العام والهندسة الفراغية ثلاثية الأبعاد",
+      "order": 2,
+      "id": "sec_520ce9ac-417c-4144-a5e3-1493bd6209ec",
+      "createdAt": "2026-08-20T11:54:31.153Z"
+    },
+    {
+      "tenantId": "tenant_71454b28-0ecc-4083-9a7b-72fb2c0a9571",
+      "courseId": "crs_d136a754-b241-4e3e-9a8c-266ad550d6df",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_43610c8f-0429-48d7-aa01-59fa2c486e17",
+      "createdAt": "2026-08-20T12:12:15.608Z"
+    },
+    {
+      "tenantId": "tenant_a69f2fd5-409c-467c-a1b0-874499b61dfc",
+      "courseId": "crs_69b05f40-6ce9-40c9-93aa-fcc392d377e9",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_a0e5b170-36ba-4b35-acdd-cf5d30a9e533",
+      "createdAt": "2026-08-20T12:16:28.767Z"
+    },
+    {
+      "tenantId": "tenant_b52a8c6b-ceb7-4f97-bcd9-e61e1bde0617",
+      "courseId": "crs_c61b0078-cf63-47b7-bbc0-ecb3ca81a605",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_4af46171-c42e-4283-8173-fb6d4321bf8d",
+      "createdAt": "2026-08-20T12:16:28.879Z"
+    },
+    {
+      "tenantId": "tenant_6f735579-12cb-40e8-a038-b285de59e2d5",
+      "courseId": "crs_85079748-2c92-4375-a0d9-021c6e64b573",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_1a774c04-ad52-4374-b07a-9eaf925b7cf5",
+      "createdAt": "2026-08-20T12:16:28.987Z"
+    },
+    {
+      "tenantId": "tenant_a53154cf-686f-4226-85dc-bcf29222d60b",
+      "courseId": "crs_54082181-9bc4-49b3-b420-2aa906cb178d",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_976ceaf4-be65-4b73-9686-ed1f222bc17e",
+      "createdAt": "2026-08-20T12:16:29.099Z"
+    },
+    {
+      "tenantId": "tenant_8dd65e2c-4b4c-44d4-8233-78ebda62643f",
+      "courseId": "crs_7e88325e-936b-416b-ab84-01e428af3e9f",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_f7b7ae5f-822f-4e43-8863-5610a3d583b4",
+      "createdAt": "2026-08-20T12:16:29.210Z"
+    },
+    {
+      "tenantId": "tenant_ba21df39-469f-4ef8-90c2-251d6f2560ba",
+      "courseId": "crs_91950a85-2b20-46b9-8259-82c75923c57a",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_a2d3fe2c-9c6c-4240-a3df-76f66115d351",
+      "createdAt": "2026-08-20T12:16:29.321Z"
+    },
+    {
+      "tenantId": "tenant_22aab2af-677c-44aa-b636-6f5711faec9b",
+      "courseId": "crs_2f5600e7-38b0-4828-b169-068afb94904d",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_db15d598-3f63-47e5-ae64-83f7c4c37053",
+      "createdAt": "2026-08-20T12:16:29.436Z"
+    },
+    {
+      "tenantId": "tenant_7d7c4431-cbf9-41e3-a15f-451e89c78d16",
+      "courseId": "crs_33afdc23-8fd1-44e6-9b2e-4432f428375e",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_4d505a11-2242-472f-ae64-665462f8c146",
+      "createdAt": "2026-08-20T12:16:29.547Z"
+    },
+    {
+      "tenantId": "tenant_ba9991c3-af32-4486-9edc-9f1d6920d005",
+      "courseId": "crs_03473970-2197-414d-9811-ecf58004d817",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_d2132781-409d-4ceb-b6ec-75634720716d",
+      "createdAt": "2026-08-20T12:16:29.669Z"
+    },
+    {
+      "tenantId": "tenant_76ed2aaa-705a-4982-9e8f-5a14053fd58c",
+      "courseId": "crs_6219acdb-12e7-4929-acad-b50a48235957",
+      "title": "الوحدة الأولى: البداية والتأسيس",
+      "order": 1,
+      "id": "sec_c965999f-7c9c-4409-bf91-38fee484c055",
+      "createdAt": "2026-08-20T12:16:29.803Z"
+    }
+  ],
+  "lessons": [
+    {
+      "tenantId": "tenant_9372eafe-e2ac-47c0-8ec1-113b0084e2fc",
+      "courseId": "crs_844b22db-6be0-42ff-8bf3-8975b4d08b89",
+      "sectionId": "sec_7257d003-4059-415e-b5de-ff7bf98adc92",
+      "title": "الدرس الأول: مراجعة أساسيات الاشتقاق وقواعد الدوال المثلثية",
+      "description": "شرح تفصيلي لقواعد اشتقاق الدوال الجبرية والدوال المثلثية مع أمثلة عملية.",
+      "order": 1,
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "videoDurationSeconds": 1800,
+      "videoProvider": "cdn",
+      "files": [
+        {
+          "id": "f1",
+          "name": "مذكرة_شرح_قواعد_الاشتقاق_النموذجية.pdf",
+          "fileUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+          "fileType": "pdf",
+          "sizeBytes": 2450000
+        },
+        {
+          "id": "f2",
+          "name": "ملخص_القوانين_والمتطابقات_الهامة.pdf",
+          "fileUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+          "fileType": "pdf",
+          "sizeBytes": 1200000
+        }
+      ],
+      "homeworkId": "hw_bac6d4b7-9454-498b-89bb-d06624637810",
+      "id": "lsn_5e1888ee-4c70-408c-9179-13799d343645",
+      "createdAt": "2026-08-20T11:54:31.154Z"
+    },
+    {
+      "tenantId": "tenant_9372eafe-e2ac-47c0-8ec1-113b0084e2fc",
+      "courseId": "crs_844b22db-6be0-42ff-8bf3-8975b4d08b89",
+      "sectionId": "sec_7257d003-4059-415e-b5de-ff7bf98adc92",
+      "title": "الدرس الثاني: المشتقات العليا وتطبيقات هندسية ومعادلة المماس",
+      "description": "إيجاد معادلات المماس والعمودي وتطبيقات معدلات التغير المرتبطة بالزمن.",
+      "order": 2,
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "videoDurationSeconds": 2100,
+      "videoProvider": "cdn",
+      "files": [
+        {
+          "id": "f3",
+          "name": "أوراق_عمل_المشتقات_العليا.pdf",
+          "fileUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+          "fileType": "pdf",
+          "sizeBytes": 1800000
+        }
+      ],
+      "examId": "exm_4a9d066c-b74f-416c-b115-40a2918acf98",
+      "id": "lsn_5d6f458c-5611-48ee-adc8-f4ff2a39ff49",
+      "createdAt": "2026-08-20T11:54:31.154Z"
+    },
+    {
+      "tenantId": "tenant_9372eafe-e2ac-47c0-8ec1-113b0084e2fc",
+      "courseId": "crs_844b22db-6be0-42ff-8bf3-8975b4d08b89",
+      "sectionId": "sec_520ce9ac-417c-4144-a5e3-1493bd6209ec",
+      "title": "الدرس الثالث: المحددات والمصفوفات وحل المعادلات الخطية",
+      "description": "خواص المحددات، إيجاد المعكوس الضربي للمصفوفة بطريقة العوامل المرافقة، واستخدام كرامر.",
+      "order": 1,
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "videoDurationSeconds": 1950,
+      "videoProvider": "cdn",
+      "files": [
+        {
+          "id": "f4",
+          "name": "شرح_المحددات_وطريقة_كرامر.pdf",
+          "fileUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+          "fileType": "pdf",
+          "sizeBytes": 3100000
+        }
+      ],
+      "id": "lsn_63d8eb64-4549-4aad-a71d-7c6255bab28a",
+      "createdAt": "2026-08-20T11:54:31.154Z"
+    }
+  ],
+  "subscriptionCodes": [],
+  "codeRedemptionLogs": [],
+  "enrollments": [],
+  "exams": [],
+  "examDrafts": [],
+  "examSubmissions": [],
+  "homeworks": [],
+  "homeworkSubmissions": [],
+  "studentProgress": [],
+  "announcements": [],
+  "mediaItems": [],
+  "notifications": []
+}
